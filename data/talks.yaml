@@ -1,3 +1,11 @@
+- name: New Constructions of Designated-Verifier SNARGs for P and Batch-NP
+  venues:
+    - name: CMU Crypto Seminar
+
+- name: Membership-Private Registration-Based Encryption
+  venues:
+    - name: Stanford Crypto Seminar
+
 - name: Multiparty Computation with Minimal Overhead without Circuit Transformation
   venues:
     - name: CRYPTO 2026
@@ -45,6 +53,7 @@
 
 - name: How to Trace Viral Content in End-to-End Encrypted Messaging
   venues:
+    - name: ASIACRYPT 2026
     - name: UMD College Park
 
 - name: Scalable Multiparty Garbling

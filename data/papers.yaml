@@ -10,6 +10,8 @@
     - ASIACRYPT 2026
   resources:
     eprint: "https://eprint.iacr.org/2025/1052"
+    proceedings: "https://doi.org/10.1007/978-3-032-45142-2_18"
+    slides: "slides/BGHJK26.pdf"
 
 - title: "HoneyCodes: Auditable Short-Code Authentication After Verifier Compromise"
   year: 2026
@@ -30,6 +32,7 @@
     - CRYPTO 2026
     - TPMPC 2026
   resources:
+    eprint: "https://eprint.iacr.org/2026/2891"
     slides: "slides/HPW26.pdf"
     proceedings: "https://doi.org/10.1007/978-3-032-35418-1_5"
 
